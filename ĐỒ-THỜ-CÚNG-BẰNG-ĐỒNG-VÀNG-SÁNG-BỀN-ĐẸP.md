@@ -1,0 +1,10 @@
+[Bộ đồ thờ bằng đồng](http://congdongduc.com/bo-do-tho-cung-bang-dong-hoang-gia-hn) vàng sáng bóng:
+kích thước: cao 25cm,35cm,45cm,55cm,65cm,75cm…
+Bộ đỉnh đồng gồm: 1 đỉnh, 2 hạc,2 chân nến,lọ hoa,ống cắm hương,2 mâm quả,1 ngai chén,chóe nước…
+Chất liệu: đồng vàng, đúc hoa văn tinh xảo
+Chỉ cần Qúy khách có yêu cầu mua bộ đồ thờ. Chúng tôi sẽ có chuyên gia đến tận nhà tư vấn kích thước,kiểu dáng phù hợp với không gian của từng Gia đình.
+[Đồ đồng thờ cúng công nghệ đúc đài loan](http://congdongduc.com/bo-do-tho-cung-bang-dong-hoang-gia-hn) được khách hàng lựa chọn trong vài năm trở lại đây tăng dần,bởi chất lượng đồng cũng như giá trị thẩm mỹ tinh tế, hoa văn đồng liên doanh sắc nét,nổi 2d,3d hơn hàng thủ công truyền thống.
+  Sản phẩm đồng liên doanh theo công nghệ đài loan được sản xuất kỹ thuật,từ nguyên liệu đồng nhập khẩu từ Hàn quốc, bao gồm bộ đồ đồng gia tiên như: đỉnh đồng 3d, hạc thờ,chân đèn,ngai 3 chén,mâm bồng… chất lượng đồng vàng sáng có độ bền đẹp trên 20 năm. Đồng không bị xuống màu,sáng bóng tinh tế, họa tiết rồng trầu nổi.
+Hoàng Gia Hà Nội là một trong những cơ sở đúc đồng lớn, chuyên bán các loại cuốn thư bằng đồng,câu đối đồng chữ hán nôm,chữ việt,cuốn thư bằng đồng thếp vàng,hoành phi mạ vàng 24k dùng thờ phụng gia tiên,từ đường họ,đền thờ,điện thờ ý nghĩa và giá trị, nơi bán đồ cúng cao cấp nhất Hải phòng là cửa hàng Hoàng Gia Hà Nội  hp.
+Với đội ngũ thợ có tay nghề cao, nhiều năm kinh nghiệm, chúng tôi luôn tạo ra những sản phẩm đồ thờ cúng kiểu dáng, đường nét hoa văn được chắt lọc, tinh xảo, tinh túy thuần Việt. Đồ đồng thờ cúng Hoàng Gia Hà Nội được sản xuất trực tiếp, giao hàng tận tay không qua bất kì khâu trung gian nào nên giá thành luôn cạnh tranh nhất so với những sản phẩm cùng loại trên thị trường.
+Cùng với đó, chế độ bảo hành sản phẩm lâu dài và đội ngũ nhân viên chuyên nghiệp tại Hoàng Gia Hà Nội  cũng là yếu tố khiến nhiều khách hàng gần xa tin dùng, lựa chọn. Nếu bạn vẫn còn băn khoăn, hãy liên hệ ngay với đồng mỹ nghệ Hoàng Gia Hà Nội để được tư vấn một cách tận tình và chu đáo nhất.
