@@ -1,0 +1,10 @@
+[http://congdongduc.com/bo-do-tho-cung-bang-dong-hoang-gia-hn](http://congdongduc.com/bo-do-tho-cung-bang-dong-hoang-gia-hn) – Đồ Đồng Hoàng Gia 
+Đặc điểm:
+- Được đúc bằng đồng đỏ khảm bạc nguyên chất.
+- Đường nét hoa văn chạm chọn lọc tinh xảo và thuần Việt.
+- Màu sắc đồng đỏ và bạc kết hợp hài hòa, bền đẹp và sang trọng.
+Lư hương là một trong những đồ thờ cúng đặt trên bàn thờ, chùa chiền...dùng để đốt trầm hương, theo quan niệm tâm linh mùi thơm của trầm hương thể hiện sự tinh khiết, lòng thành kính. Mùi hương còn có tác dụng thanh lọc khí tốt, thu hút năng lượng, gia tăng cát khí giảm hung khí mang lại may mắn cho gia chủ.
+Trên nắp lư đúc hình con Nghê, con nghê là linh vật đặc biệt cho văn hóa Việt, thường có nhiều đồ thờ cúng khắc hình con Kỳ Lân, ý nghĩa của hai con vật này là gần giống nhau nhưng Kỳ Lân là biểu tượng văn hóa của người Trung Hoa. Nghê là loài vật huyền thoại, nó giống như sư tử nhưng hiền lành hơn, vừa có vai trò hoá giải sát khí , vừa mang lại tài lộc cho nên nghê được sử dụng rất phổ biến với người Việt.
+Hoàng Gia Hà Nội là một trong những cơ sở đúc đồng lớn, chuyên bán các loại cuốn thư bằng đồng,câu đối đồng chữ hán nôm,chữ việt,cuốn thư bằng đồng thếp vàng,hoành phi mạ vàng 24k dùng thờ phụng gia tiên,từ đường họ,đền thờ,điện thờ ý nghĩa và giá trị, nơi bán đồ cúng cao cấp nhất Hải phòng là cửa hàng Hoàng Gia Hà Nội  hp.
+Với đội ngũ thợ có tay nghề cao, nhiều năm kinh nghiệm, chúng tôi luôn tạo ra những sản phẩm đồ thờ cúng kiểu dáng, đường nét hoa văn được chắt lọc, tinh xảo, tinh túy thuần Việt. Đồ đồng thờ cúng Hoàng Gia Hà Nội được sản xuất trực tiếp, giao hàng tận tay không qua bất kì khâu trung gian nào nên giá thành luôn cạnh tranh nhất so với những sản phẩm cùng loại trên thị trường.
+Cùng với đó, chế độ bảo hành sản phẩm lâu dài và đội ngũ nhân viên chuyên nghiệp tại Hoàng Gia Hà Nội  cũng là yếu tố khiến nhiều khách hàng gần xa tin dùng, lựa chọn. Nếu bạn vẫn còn băn khoăn, hãy liên hệ ngay với đồng mỹ nghệ Hoàng Gia Hà Nội để được tư vấn một cách tận tình và chu đáo nhất.
