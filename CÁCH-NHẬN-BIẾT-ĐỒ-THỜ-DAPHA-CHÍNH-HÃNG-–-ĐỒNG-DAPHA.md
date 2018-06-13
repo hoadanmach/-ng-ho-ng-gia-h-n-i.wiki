@@ -1,0 +1,12 @@
+Đồ đồng xin giới thiệu với Qúy khách hàng cách nhận biết và phân biệt [đồ thờ cúng dapha chất lượng](http://congdongduc.com/bo-do-tho-cung-bang-dong-hoang-gia-hn) tốt,bảo hành dài hạn. Trong thời gian gần đây chúng tôi tiếp xúc nhiều với khách hàng có nhu cầu mua đồ thờ cúng hãng daph – đại phát.
+  Trước hết về đỉnh đồng dapha: được đúc công nghệ 3d cho nên họa tiết nổi khối rõ nét, phần chi tiết nổi cao từ 2-5cm, phần nghê trên lắp đỉnh đúc vẩy,cánh và khuôn mặt nghê có hồn, trong đỉnh đúc chìm logo DAPHA. Chân đỉnh là đầu 3 ông nghê 3 góc, đế đồng tròn hình hoa văn xung quanh.
+   Đôi hạc đồng dapha đứng lưng rùa: Lưng rùa đúc nổi logo dapha, cánh hạc nổi lông xòe, đầu hạc được dán tem dapha,ngậm cành sen
+Chân nến đồng dapha: Đúc phần đĩa hình tứ linh Long lân quy phụng rõ,sắc nét, trên đỉnh chân nến dán tem mác dapha, chân đỉnh đúc hình tứ linh nổi khối cao cấp. nổi khối 3d xo với những hãng khác.
+ [Ý nghĩa đồ thờ bằng đồng](http://congdongduc.com/bo-do-tho-cung-bang-dong-hoang-gia-hn) – đồ đồng đại phát dapha
+    Đồ đồng là một trong những nguyên liệu cổ xưa nhất được dùng để chế tác các loại vật dụng thờ cúng mà mọi dân tộc,tôn giáo trên khắp thế giới đều dùng, do đặc tính bền đẹp của đồng. Những đồ đồng cổ được ưa chuộng nhất,giá trị nhất được làm ra từ đồng cách đây hàng ngàn năm.
+     Như vậy,những sản phẩm đồng dùng trong thờ cúng đã gắn liệu với những hoạt động tín ngưỡng của con người đặc biết là những Quốc gia Châu á, trở thành một trong những  biểu trưng của bản sắc văn hóa dân tộc với những đền thờ,chùa,lăng miếu… Trong đó có tượng phật được đúc bằng đồng để tồn tại bền vững theo thời gian.
+Là đứa con tinh thần của làng nghề đúc đồng truyền thống Vạn Điểm, Ý Yên, Nam Định, Đồng mỹ nghệ Hoàng Gia Hà Nội tự hào với nhiều năm kinh nghiệm sản xuất và phân phối các sản phẩm đồ đồng, đặc biệt là đồ thờ cúng bằng đồng. 
+“Tâm” và “Tài” luôn là hai phạm trù song hành đối với những nhà sản xuất đồ thờ cúng bằng đồng. Cũng chính vì vậy những người nghệ nhân của Đồng mỹ nghệ Hoàng Gia Hà Nội luôn đặt cho mình cái “Tâm” , sự tỉ mỉ khéo léo để làm ra những sản phẩm đồ thờ cúng bằng đồng tinh xảo; mang đến cho khách hàng những sản phẩm chất lượng cao nhất trên thị trường.
+Cùng với phương châm “ Khách hàng luôn là thượng đế, đặt vị trí của mình vào khách hàng để tư vấn và cung cấp dịch vụ”,trong những năm qua, đồng mỹ nghệ Hoàng Gia Hà Nội đã và đang không ngừng phấn đấu, nâng cao chất lượng và cải tiến mẫu mã để mang lại nhiều lợi ích hơn và có thể đáp ứng mọi yêu cầu của khách hàng.
+Hoàng Gia Hà Nội – Tinh hoa Văn hóa Việt!
+
